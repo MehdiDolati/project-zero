@@ -184,7 +184,8 @@ Registered external sources that project artifacts cite
 
 | ID | Title | Status | Location |
 |----|-------|--------|----------|
-| AC001 | Question Formulation Agent Contract (v1.1) | draft | [governance/agent-contracts/AC001-question-formulation.md](governance/agent-contracts/AC001-question-formulation.md) |
+| AC001 | Question Formulation Agent Contract (v1.2) | draft | [governance/agent-contracts/AC001-question-formulation.md](governance/agent-contracts/AC001-question-formulation.md) |
+| AC002 | Hypothesis Design Agent Contract (v1.2) | draft; three manual Q001 trials; not approved | [governance/agent-contracts/AC002-hypothesis-design.md](governance/agent-contracts/AC002-hypothesis-design.md) |
 
 ## Governance
 

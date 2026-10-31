@@ -1,6 +1,6 @@
 {
-  "registry-version": "1.19.4",
-  "updated": "2026-10-09",
+  "registry-version": "1.19.5",
+  "updated": "2026-10-28",
   "description": "Machine-addressable index of Project Zero artifacts by stable identity. Resolve an artifact identity here before assuming a file is missing or renamed.",
   "coverage-note": "Coverage includes governance artifacts, rules, templates, agent contracts, questions, experiments, and sources. Documents, principles, hypotheses, decisions, and sessions are registered in README.md only. Closing that gap is an open governance issue, not an intentional scope limit.",
   "artifacts": [
@@ -145,7 +145,15 @@
       "type": "agent-contract",
       "title": "Question Formulation Agent Contract",
       "path": "governance/agent-contracts/AC001-question-formulation.md",
-      "version": "1.1",
+      "version": "1.2",
+      "status": "draft"
+    },
+    {
+      "id": "AC002",
+      "type": "agent-contract",
+      "title": "Hypothesis Design Agent Contract",
+      "path": "governance/agent-contracts/AC002-hypothesis-design.md",
+      "version": "1.2",
       "status": "draft"
     },
     {
@@ -153,7 +161,7 @@
       "type": "question",
       "title": "Conditional Mean Reversion in AUDCAD, AUDNZD, and NZDCAD",
       "path": "questions/Q001-conditional-mean-reversion-aud-crosses.md",
-      "version": "1.0",
+      "version": "1.2",
       "status": "draft"
     },
     {

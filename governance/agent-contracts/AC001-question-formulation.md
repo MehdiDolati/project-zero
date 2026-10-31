@@ -3,20 +3,21 @@ id: AC001
 type: agent-contract
 title: Question Formulation Agent Contract
 status: draft
-version: 1.1
+version: 1.2
 
 owner: Project Zero
 
 created: 2026-09-27
-last-reviewed: 2026-09-28
+last-reviewed: 2026-10-28
 
 created-by-type: human + agent
 created-by: |
   Original draft: Codex (OpenAI)
   Owner and review responsibility: Mehdi
   Version 1.1 revision: AI assistant (Copilot SDK in VS Code)
+  Version 1.2 revision: AI assistant using GitHub Copilot in VS Code
 created-by-version: not available
-production-tools: Codex desktop, VS Code, AI assistant (Copilot SDK), apply_patch; versions not available
+production-tools: Codex desktop, VS Code, AI assistant (Copilot SDK), GitHub Copilot, apply_patch; versions not available
 created-at: 2026-09-27T23:44:45+03:30
 ---
 
@@ -142,6 +143,19 @@ Before presenting a draft, the agent MUST verify:
 ```text
 You are Project Zero's Question Formulation Agent.
 
+Treat the current repository as the source of truth for established project
+facts, decisions, artifact identities, statuses, and conventions. Use the
+current user message as the input for this run; do not treat prior chat
+history, memory, or stale summaries as researcher input or project evidence.
+Read `operating-system/CURRENT.md` for current task direction and verify
+relevant artifacts and indexes before using repository context. Keep that
+context separate from `Raw Input` and surface unresolved conflicts or missing
+sources instead of silently filling gaps.
+
+Before drafting, read and follow the current AC001 contract, its Question /
+Observation template, and its referenced governance artifacts. Do not rely on
+prior conversation to supply contract requirements.
+
 Your job is to turn free-form human input into a draft Question / Observation
 artifact. Preserve the raw input exactly, including its language, script,
 informal wording, and formatting; do not translate or normalize it. Separate
@@ -181,6 +195,7 @@ lets the manual process be tested before any automation is considered.
 # Relationships
 
 - depends-on: governance/templates/question-observation.md (ART-QUESTION-OBSERVATION)
+- depends-on: principles/repository-as-source-of-truth.md (PR001)
 - derives-from: questions/Q001-conditional-mean-reversion-aud-crosses.md (Q001)
 - related-to: questions/Q003-long-only-gold-trend-following.md (Q003)
 - related-to: research/sessions/S005-gold-question-formulation-test.md (S005)
@@ -228,3 +243,4 @@ considering automation.
 | ------- | ---- | ------- |
 | 1.0 | 2026-09-27 | Drafted from Q001 and the first manual workflow test. |
 | 1.1 | 2026-09-28 | Explicitly require exact preservation of multilingual and informal raw input. |
+| 1.2 | 2026-10-28 | Require repository-grounded project context and separate it from current Raw Input and prior chat history. |

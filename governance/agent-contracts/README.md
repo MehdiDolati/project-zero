@@ -16,4 +16,5 @@ automation decision under [RG001](../rules/RG001-automation-follows-stability.md
 
 | ID | Title | Status |
 |----|-------|--------|
-| AC001 | Question Formulation Agent Contract | draft (v1.1) |
+| AC001 | Question Formulation Agent Contract | draft (v1.2) |
+| AC002 | Hypothesis Design Agent Contract | draft (v1.2; three manual Q001 trials, not approved) |

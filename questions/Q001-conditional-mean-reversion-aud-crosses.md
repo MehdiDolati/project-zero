@@ -3,27 +3,32 @@ id: Q001
 type: question
 title: Conditional Mean Reversion in AUDCAD, AUDNZD, and NZDCAD
 status: draft
-version: 1.0
+version: 1.2
 
 owner: Project Zero
 
 created: 2026-09-27
-last-reviewed: 2026-09-27
+last-reviewed: 2026-10-28
 
 created-by-type: human + agent
 created-by: |
-  Primary: Codex (OpenAI)
+  Original draft: Codex (OpenAI)
   Source input and direction: Mehdi
+  Version 1.1 revision: AI assistant using GitHub Copilot in VS Code
+  Version 1.2 revision: AI assistant using GitHub Copilot in VS Code
 created-by-version: not available
-production-tools: ChatGPT, Codex desktop, apply_patch; versions not available
+production-tools: ChatGPT, Codex desktop, VS Code, GitHub Copilot, apply_patch; versions not available
 created-at: 2026-09-27T23:24:38+03:30
 ---
 
 # Purpose
 
-Preserve and structure a reported observation about possible mean-reverting
-behavior in three AUD, CAD, and NZD currency crosses so that it can be
-investigated without treating it as established evidence or a trading edge.
+Preserve and investigate a reported observation about possible conditional
+mean-reverting behavior in AUDCAD, AUDNZD, and NZDCAD. Assess whether evidence
+supports identifying a candidate trading opportunity for further strategy
+development and empirical evaluation, while using this investigation as a
+bounded pilot of Project Zero's research process. Neither a trading edge nor
+general process repeatability is presumed.
 
 ---
 
@@ -31,8 +36,12 @@ investigated without treating it as established evidence or a trading edge.
 
 The researcher reported prior strategy tests using Bollinger Bands and a
 Kaufman Efficiency Ratio regime filter. The reported results raised three
-distinct concerns: whether conditional mean reversion exists, what could
-explain it, and whether a robust strategy can exploit it without overfitting.
+connected but distinct concerns: whether evidence supports a potential trading
+opportunity, what could explain the behavior, and whether a candidate strategy
+can exploit it robustly after trading costs. The investigation also has a
+separate research-process objective: to pilot whether Project Zero's process
+supports disciplined, traceable opportunity discovery, including rejection of
+unsupported opportunities.
 
 This artifact is the first manual use of the Question / Observation template.
 
@@ -102,27 +111,92 @@ exists for these claims.
 
 ## Primary Research Question
 
-For each of AUDCAD, AUDNZD, and NZDCAD, does a pre-specified, cost-aware,
-out-of-sample research protocol find conditional mean-reverting behavior that
-is stable enough to justify formulating a testable hypothesis?
+For AUDCAD, AUDNZD, and NZDCAD, considered separately where evidence permits,
+what evidence, if any, supports identifying a candidate conditional
+mean-reversion opportunity worth further strategy development and empirical
+evaluation, and what evidence weighs against identifying one?
+
+## Candidate Opportunity Meaning
+
+Here, a candidate opportunity means a possibility judged worth further
+strategy development and empirical evaluation. Identifying one does not
+establish profitability, robustness, readiness for deployment, or permission
+to trade. The evidence and decision criteria for judging whether a candidate
+warrants that further work remain unresolved.
+
+## Research-Process Pilot Objective
+
+Use this investigation as a pilot to assess whether Project Zero's research
+process supports disciplined, traceable, and repeatable opportunity discovery,
+including the ability to reject unsupported opportunities. This process
+assessment is related to, but distinct from, whether a candidate trading
+opportunity is identified. Finding a promising candidate would not establish
+that the research process is repeatable. One investigation can provide
+case-specific pilot evidence and reveal process strengths or shortcomings;
+it cannot establish general repeatability across research cases. That broader
+claim would require evidence from additional cases.
+
+## Pilot Observation Dimensions
+
+During this case, observe how the research process handles:
+
+- **Traceability and rationale:** whether claims and decisions can be followed
+  to their motivating Question, relevant evidence, assumptions, and stated
+  rationale, including alternatives and uncertainty where relevant.
+- **Uncertainty and provenance:** whether reported observations, assumptions,
+  unknowns, and evidence from reproducible experiments remain distinguishable
+  as the work progresses.
+- **Negative or inconclusive outcomes:** whether unsupported candidates,
+  failures, and inconclusive findings can be retained with their reasoning
+  rather than omitted or recast as positive results.
+- **Research-stage separation and reproducibility:** whether Questions,
+  falsifiable Hypotheses, repeatable Experiments, and resulting Evidence are
+  kept distinct, and whether an Experiment's method and assumptions allow its
+  Evidence to be understood and reproduced.
+
+These are qualitative dimensions to observe in this pilot, grounded in the
+research methodology and existing artifact conventions. They are not approved
+metrics, pass/fail criteria, or evidence that the process is generally
+repeatable. How observations will be recorded and evaluated remains open.
 
 ## Related but Independent Questions
 
-1. Which economic or market-structure mechanisms, if any, plausibly explain
-   the identified behavior and predict the regimes in which it should appear?
-2. Can a Bollinger Band and Kaufman Efficiency Ratio strategy exploit any
-   identified behavior robustly after controls for multiple testing,
-   overfitting, and realistic trading costs?
+1. Which mechanisms, if any, could explain identified behavior and predict its regimes?
+2. Can a separately specified candidate strategy exploit any identified
+   behavior after trading costs? Strategy performance is distinct from
+   evidence that the underlying behavior exists.
+3. How robust and stable are the empirical behavior and any candidate
+   strategy results across the three pairs, periods, and relevant conditions?
+   The applicable scope and evaluation criteria remain to be established.
+
+## Evidence Distinctions
+
+- Empirical evidence for conditional mean-reverting behavior does not by
+  itself establish that a strategy can exploit it.
+- Evidence and conclusions MUST remain distinguishable by currency pair where
+  applicable. A result for one pair MUST NOT be generalized to another pair
+  or to all three without supporting evidence.
+- A candidate strategy's performance after trading costs is a separate
+  question from the presence of the behavior.
+- Robustness and stability evidence must be interpreted separately from an
+  initial result or candidate strategy outcome; the relevant evaluation scope
+  and criteria remain unresolved.
+- Evidence about this investigation's process quality is a pilot observation
+  about one case, not evidence that the process is generally repeatable.
 
 ## Scope
 
 - Instruments: AUDCAD, AUDNZD, and NZDCAD.
+- Evidence and conclusions are considered separately by pair where applicable;
+  the presence of all three pairs in scope does not presume common behavior.
 - Initial observation: models reportedly created in 2023 and rechecked through
   2026; the exact periods remain to be established.
-- Focus: empirical behavior and research framing, not a trading recommendation
-  or a claim of profitability.
-- Excludes: a conclusion about economic causality or strategy viability until
-  the related independent questions are investigated.
+- Focus: evaluating whether evidence supports a candidate trading opportunity
+  and piloting the research process used to investigate it.
+- This artifact does not establish a trading recommendation, profitability,
+  causal explanation, or general repeatability of the research process.
+- Strategy performance after costs and robustness or stability remain
+  distinct questions requiring their own evidence.
 
 ## Open Clarifications
 
@@ -133,17 +207,21 @@ is stable enough to justify formulating a testable hypothesis?
 4. Which costs and execution assumptions were included?
 5. What result records, source files, or platform projects can be preserved?
 6. What observable economic mechanism is currently suspected?
-7. What objective threshold would justify moving from this question to a
-   hypothesis?
+7. What evidence or criteria, if any, would warrant further strategy development?
+8. Which process dimensions and records will inform this single-case pilot?
+9. What additional cases would be needed before making a broader repeatability claim?
+10. How will pilot observations be recorded and evaluated without predefined metrics or pass/fail criteria?
 
 ---
 
 # Rationale
 
 The reported results are useful starting information, but neither an observed
-backtest nor a later recheck establishes a persistent trading edge. Separating
-the empirical question from the mechanism and strategy questions prevents a
-single favorable result from being treated as proof of all three.
+backtest nor a later recheck establishes a trading opportunity. Separating
+evidence about market behavior, candidate strategy performance, robustness,
+and the research-process pilot prevents one favorable result or one case from
+being treated as proof of the others. Negative findings may reject an
+unsupported opportunity or expose shortcomings in the process.
 
 ---
 
@@ -174,6 +252,12 @@ single favorable result from being treated as proof of all three.
 - User-reported results MUST NOT be treated as verified Project Zero evidence.
 - The artifact MUST NOT claim that mean reversion, an economic mechanism, or a
   profitable strategy has been established.
+- The artifact MUST distinguish evidence about a candidate opportunity from
+  evidence about the research process. A single pilot MUST NOT be represented
+  as establishing general process repeatability.
+- Evidence and conclusions MUST remain distinguishable by currency pair where
+  applicable. Findings for one pair MUST NOT be generalized to another pair
+  without supporting evidence.
 - Any later hypothesis MUST preserve the distinction between the primary and
   related independent questions.
 
@@ -192,3 +276,5 @@ preserved as Evidence originating from a reproducible experiment.
 | Version | Date | Summary |
 | ------- | ---- | ------- |
 | 1.0 | 2026-09-27 | First manual Question / Observation workflow result. |
+| 1.1 | 2026-10-28 | Reframed the trading objective and added a distinct, bounded research-process pilot objective. |
+| 1.2 | 2026-10-28 | Clarified candidate-opportunity meaning, pilot observation dimensions, and pair-level conclusions. |

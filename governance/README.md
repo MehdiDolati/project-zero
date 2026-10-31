@@ -68,7 +68,9 @@ active governance rules; a contract remains `draft` until manual use has
 validated it.
 
 - [AC001](agent-contracts/AC001-question-formulation.md) — Question
-  Formulation Agent Contract, draft
+   Formulation Agent Contract, draft (v1.2)
+- [AC002](agent-contracts/AC002-hypothesis-design.md) — Hypothesis Design
+   Agent Contract, draft (v1.2; three manual Q001 trials, not approved)
 
 ---
 
